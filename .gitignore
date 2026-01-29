@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.mscx
+*.mscz
+*.pdf
+audiosettings.json
+viewsettings.json
+META-INF/
+Thumbnails/

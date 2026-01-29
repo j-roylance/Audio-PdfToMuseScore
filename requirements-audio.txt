@@ -1,0 +1,5 @@
+# Audio → MuseScore converter dependencies.
+# Install: pip install -r requirements-audio.txt
+# Also requires MuseScore 3 or 4 (see README-AUDIO.md).
+
+basic-pitch>=0.4.0
